@@ -1,0 +1,4 @@
+# Keeps line endings right, so the Gradle scripts run on every system.
+gradlew text eol=lf
+*.bat text eol=crlf
+*.jar binary

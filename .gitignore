@@ -1,0 +1,13 @@
+# Your signing key. NEVER commit it.
+signing-key/
+*.pem
+*.key
+
+# Build output and local settings
+build/
+.gradle/
+.kotlin/
+local.properties
+.idea/
+*.iml
+.DS_Store
