@@ -1,4 +1,4 @@
-// Turns your compiled code into the two files Desk Dashboard downloads from a GitHub release.
+// Turns your compiled code into the two files GridWork downloads from a GitHub release.
 // You normally never edit this file. It works the same on Windows, Mac and Linux.
 //
 //   ./gradlew newSigningKey     makes your signing key, once

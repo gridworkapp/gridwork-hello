@@ -1,6 +1,6 @@
 # GridWork Hello
 
-An official GridWork plugin for **Desk Dashboard**: a small counter with a Settings page, a status
+An official plugin for **GridWork**, the tablet dashboard: a small counter with a Settings page, a status
 line, a Home widget, a Quick routines button and a tab.
 
 Install it on the tablet: **Settings > Plugins**, add a plugin and enter `gridworkapp/gridwork-hello`.

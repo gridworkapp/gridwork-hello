@@ -1,4 +1,4 @@
-// The build tools and their versions. They match the Desk Dashboard app, so that the Compose code
+// The build tools and their versions. They match the GridWork app, so that the Compose code
 // in your plugin lines up with what the app runs. Don't change them on their own.
 plugins {
     base // gives "./gradlew clean", which removes the build folder with your plugin.zip
